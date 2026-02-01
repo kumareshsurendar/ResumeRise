@@ -1,0 +1,15 @@
+Kumaresh [Last Name]
+Sengkang, Singapore | +65 9xxx xxxx | kumaresh@example.com | linkedin.com/in/kumaresh-xxx
+
+PROFESSIONAL SUMMARY
+Python Developer with 4+ years experience building automation tools, APIs and data pipelines.
+Strong in CrewAI, LangChain, FastAPI, PostgreSQL, Docker.
+
+EXPERIENCE
+Python Backend Developer
+Company XYZ, Singapore — Jan 2022 – Present
+• Developed internal automation agents using CrewAI and OpenAI
+...
+
+SKILLS
+Python, LangChain, CrewAI, FastAPI, SQL, Git, Docker, AWS basics
